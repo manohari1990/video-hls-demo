@@ -13,7 +13,7 @@ const VideoPlayer = () => {
                 startLevel: -1
             });
 
-            hls.loadSource("http://localhost:3000/output/test1/master.m3u8")
+            hls.loadSource("http://localhost:3000/output/1797685336815-5d06c22b0fd144a9859f48b27311ab02/master.m3u8")
 
             hls.attachMedia(video)
 
@@ -37,7 +37,7 @@ const VideoPlayer = () => {
         <video
             ref={videoRef}
             controls
-            width="700"
+            width="300"
         />
     )
 
