@@ -1,17 +1,17 @@
 import './App.css'
-import VideoPlayer from './VideoPlayer'
+import VideoList from './VideoList'
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import VideoPlayback from './VideoPlayback';
 
 function App() {
 
   return (
-    <>
-      <section id="center">
-        <VideoPlayer />
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/videos" element={<VideoList />} />
+        <Route path="/videos/:videoId" element={<VideoPlayback />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 

@@ -1,11 +1,13 @@
 import { useEffect, useRef } from "react";
 import { Hls } from "hls.js"
 
-const VideoPlayer = () => {
+const VideoPlayer = ({
+    src,
+    poster
+}) => {
     const videoRef = useRef(null)
 
     useEffect(() => {
-        console.log(videoRef.current,"==============videoRef")
         const video = videoRef.current
 
         if(Hls.isSupported()){
@@ -13,7 +15,7 @@ const VideoPlayer = () => {
                 startLevel: -1
             });
 
-            hls.loadSource("http://localhost:3000/output/1797685336815-5d06c22b0fd144a9859f48b27311ab02/master.m3u8")
+            hls.loadSource(src)
 
             hls.attachMedia(video)
 
@@ -36,8 +38,9 @@ const VideoPlayer = () => {
     return(
         <video
             ref={videoRef}
+            poster={poster}
             controls
-            width="300"
+            width="100%"
         />
     )
 
