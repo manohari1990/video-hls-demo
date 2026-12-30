@@ -8,8 +8,8 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/videos" element={<VideoList />} />
-        <Route path="/videos/:videoId" element={<VideoPlayback />} />
+        <Route path="/" element={<VideoList />} />
+        <Route path="/:videoId" element={<VideoPlayback />} />
       </Routes>
     </BrowserRouter>
   )

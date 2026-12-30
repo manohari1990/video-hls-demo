@@ -4,7 +4,7 @@ const VideoCard = ({ video }) => {
 
     const navigate = useNavigate();
     const handlePlay = () => {
-        navigate(`/videos/${video.video_id}`);
+        navigate(`/${video.video_id}`);
     };
 
 
